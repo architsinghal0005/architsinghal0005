@@ -3,6 +3,7 @@ Hey 👋, I'm Archit Singhal<br>
 💻 Passionate about C/C++, Data Structures & Algorithms <br>
 🌱 Currently learning software development and problem solving <br>
 🚀 Interested in open source and building real-world projects <br>
+🏆 Fetch-A-Thon 3.0 Winner | SSoC Season 5 Contributor <br>
 📫 Always curious to learn new technologies<br>
 
 ---
@@ -25,6 +26,21 @@ I actively practice DSA and participate in contests to strengthen problem-solvin
 </p>
 
 ---
+
+## 🏆 Achievements & Open Source Contributions
+
+### 🥇 Winner – Best Multi-Agent Workflow | Fetch-A-Thon 3.0
+- Secured the Winner position in the Best Multi-Agent Workflow category at Fetch-A-Thon 3.0.
+- A community-driven hackathon organized by Fetch.ai.
+
+### 🚀 Open Source Contributor | Social Summer of Code (SSoC) Season 5 – 2026
+- Achieved **49th rank** in SSoC Season 5.
+- Successfully got **36 Pull Requests merged** across open-source projects.
+- Contributed to open-source projects and collaborated with the developer community.
+- Received a Certificate of Contribution for outstanding contributions.
+
+---
+
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/architsinghal_12) 
